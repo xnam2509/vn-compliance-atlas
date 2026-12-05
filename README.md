@@ -4,7 +4,7 @@ Tra cứu văn bản pháp lý về an ninh mạng, dữ liệu cá nhân và tr
 
 **Mở portal:** https://xnam2509.github.io/vn-compliance-atlas/
 
-Cập nhật dữ liệu: 04/12/2026
+Cập nhật dữ liệu: 05/12/2026
 
 ---
 
@@ -15,10 +15,10 @@ Cập nhật dữ liệu: 04/12/2026
 | Văn bản pháp lý | 123 (Việt Nam 41, Lào 31, Campuchia 12, Philippines 31, Quốc tế 8) |
 | Mức ảnh hưởng | Cao 42, Trung bình 55, Thấp 26 |
 | Văn bản có ánh xạ nghĩa vụ | 93 |
-| Sản phẩm, giải pháp | 1.575 |
+| Sản phẩm, giải pháp | 1.682 |
 | Loại giải pháp | 97 (ánh xạ 104 loại) |
-| Hãng | 218 |
-| Nhà phân phối | 14 |
+| Hãng | 228 |
+| Nhà phân phối | 16 |
 
 Khung đối chiếu:
 
@@ -46,7 +46,7 @@ Có ô tìm kiếm chung (số hiệu, tên văn bản, sản phẩm, hãng), gi
 
 1. Tìm một văn bản: gõ số hiệu (ví dụ `116/2025`) vào ô tìm kiếm, chọn văn bản, xem nghĩa vụ và giải pháp liên quan.
 2. Tìm giải pháp đáp ứng một yêu cầu: tab Giải pháp, chọn Khu vực đối chiếu (ví dụ Việt Nam), chọn cấp độ TCVN 14423 hoặc văn bản pháp lý.
-3. Tìm nơi mua: mở trang sản phẩm để xem hãng, nhà phân phối hoặc kênh bán trực tiếp, nút mở trang sản phẩm của hãng.
+3. Tìm nơi mua: mở trang sản phẩm để xem hãng, nhà phân phối hoặc kênh bán (hãng bán trực tiếp, hoặc qua đối tác không qua nhà phân phối), nút mở trang sản phẩm của hãng.
 
 ## Nguồn dữ liệu và phương pháp
 
@@ -79,6 +79,6 @@ Muốn xem ngoại tuyến: tải `index.html` về và mở bằng trình duy�
 
 ## English summary
 
-VN Compliance Atlas is a single-page lookup of cybersecurity, personal data and AI regulations in Vietnam, Laos, Cambodia and the Philippines, mapped to NIST CSF 2.0, ISO/IEC 27001:2022, NIST SP 800-53, CIS Controls v8.1.2 and Vietnam's TCVN 14423:2026 and 1964 Index, and to a catalogue of 1.575 security products from 218 vendors. Data as of 04/12/2026. For reference only; not legal advice.
+VN Compliance Atlas is a single-page lookup of cybersecurity, personal data and AI regulations in Vietnam, Laos, Cambodia and the Philippines, mapped to NIST CSF 2.0, ISO/IEC 27001:2022, NIST SP 800-53, CIS Controls v8.1.2 and Vietnam's TCVN 14423:2026 and 1964 Index, and to a catalogue of 1,682 security products from 228 vendors. Data as of 05/12/2026. For reference only; not legal advice.
 
 Open the portal: https://xnam2509.github.io/vn-compliance-atlas/
