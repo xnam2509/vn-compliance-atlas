@@ -4,7 +4,7 @@ Tra cứu văn bản pháp lý về an ninh mạng, dữ liệu cá nhân và tr
 
 **Mở portal:** https://xnam2509.github.io/vn-compliance-atlas/
 
-Cập nhật dữ liệu: 05/12/2026
+Cập nhật dữ liệu: 08/12/2026
 
 ---
 
@@ -12,9 +12,9 @@ Cập nhật dữ liệu: 05/12/2026
 
 | Hạng mục | Số lượng |
 |---|---|
-| Văn bản pháp lý | 123 (Việt Nam 41, Lào 31, Campuchia 12, Philippines 31, Quốc tế 8) |
-| Mức ảnh hưởng | Cao 42, Trung bình 55, Thấp 26 |
-| Văn bản có ánh xạ nghĩa vụ | 93 |
+| Văn bản pháp lý | 124 (Việt Nam 41, Lào 31, Campuchia 13, Philippines 31, Quốc tế 8) |
+| Mức ảnh hưởng | Cao 43, Trung bình 55, Thấp 26 |
+| Văn bản có ánh xạ nghĩa vụ | 94 |
 | Sản phẩm, giải pháp | 1.682 |
 | Loại giải pháp | 97 (ánh xạ 104 loại) |
 | Hãng | 228 |
@@ -50,7 +50,7 @@ Có ô tìm kiếm chung (số hiệu, tên văn bản, sản phẩm, hãng), gi
 
 ## Nguồn dữ liệu và phương pháp
 
-- **Văn bản pháp lý:** văn bản gốc từ Công báo, cổng thông tin Chính phủ và cơ quan ban hành của từng nước; bản tiếng Anh là bản dịch tham khảo khi không có bản chính thức. Ghi rõ tình trạng hiệu lực và điểm chưa xác minh.
+- **Văn bản pháp lý:** văn bản gốc từ Công báo, cổng thông tin Chính phủ và cơ quan ban hành của từng nước; khi chưa có nguồn chính thức công khai, dùng bản đăng của bên thứ ba (nút nguồn ghi rõ "bên thứ ba"); bản tiếng Anh là bản dịch tham khảo khi không có bản chính thức. Ghi rõ tình trạng hiệu lực và điểm chưa xác minh.
 - **Ánh xạ nghĩa vụ:** loại giải pháp chỉ được gắn vào nghĩa vụ khi câu chữ nghĩa vụ nêu chức năng đó; mỗi ánh xạ có mức tin cậy (Cao, Trung bình, Thấp).
 - **Sản phẩm, hãng:** thông tin từ trang chính thức của hãng; nhà phân phối theo thông tin công bố của hãng hoặc nhà phân phối.
 - Không đưa họ tên, số điện thoại, email cá nhân của đầu mối nhà phân phối.
@@ -79,6 +79,6 @@ Muốn xem ngoại tuyến: tải `index.html` về và mở bằng trình duy�
 
 ## English summary
 
-VN Compliance Atlas is a single-page lookup of cybersecurity, personal data and AI regulations in Vietnam, Laos, Cambodia and the Philippines, mapped to NIST CSF 2.0, ISO/IEC 27001:2022, NIST SP 800-53, CIS Controls v8.1.2 and Vietnam's TCVN 14423:2026 and 1964 Index, and to a catalogue of 1,682 security products from 228 vendors. Data as of 05/12/2026. For reference only; not legal advice.
+VN Compliance Atlas is a single-page lookup of cybersecurity, personal data and AI regulations in Vietnam, Laos, Cambodia and the Philippines, mapped to NIST CSF 2.0, ISO/IEC 27001:2022, NIST SP 800-53, CIS Controls v8.1.2 and Vietnam's TCVN 14423:2026 and 1964 Index, and to a catalogue of 1,682 security products from 228 vendors. Data as of 08/12/2026. For reference only; not legal advice.
 
 Open the portal: https://xnam2509.github.io/vn-compliance-atlas/
