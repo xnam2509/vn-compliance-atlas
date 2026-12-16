@@ -12,9 +12,9 @@ Cập nhật dữ liệu: 16/12/2026
 
 | Hạng mục | Số lượng |
 |---|---|
-| Văn bản pháp lý | 125 (Việt Nam 42, Lào 31, Campuchia 13, Philippines 31, Quốc tế 8) |
-| Mức ảnh hưởng | Cao 44, Trung bình 55, Thấp 26 |
-| Văn bản có ánh xạ nghĩa vụ | 95 |
+| Văn bản pháp lý | 127 (Việt Nam 44, Lào 31, Campuchia 13, Philippines 31, Quốc tế 8) |
+| Mức ảnh hưởng | Cao 46, Trung bình 55, Thấp 26 |
+| Văn bản có ánh xạ nghĩa vụ | 97 |
 | Sản phẩm, giải pháp | 1.682 |
 | Loại giải pháp | 97 (ánh xạ 104 loại) |
 | Hãng | 228 |
